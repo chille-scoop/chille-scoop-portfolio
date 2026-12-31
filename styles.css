@@ -376,6 +376,24 @@ h3 {
   background: var(--surface);
 }
 
+.person-profile-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.person-profile-link:hover {
+  border-color: var(--red);
+  box-shadow: 0 5px 16px rgb(74 21 18 / 12%);
+}
+
+.profile-link-cue {
+  display: block;
+  margin-top: .3rem;
+  color: var(--red-dark);
+  font-size: .78rem;
+  font-weight: 800;
+}
+
 .person-card > img,
 .person-list img {
   width: 4rem;
