@@ -371,6 +371,32 @@ h3 {
   margin: .2rem;
 }
 
+.footer-contact {
+  margin-top: .8rem !important;
+  font-weight: 800;
+}
+
+.footer-social {
+  display: flex;
+  justify-content: center;
+  gap: .6rem;
+  margin-top: .45rem;
+}
+
+.footer-social a {
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: .3rem .85rem;
+  background: var(--paper);
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.footer-social a:hover {
+  border-color: var(--red);
+  background: var(--peach);
+}
+
 .team-tree {
   display: grid;
   justify-items: center;
