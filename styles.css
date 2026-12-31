@@ -338,8 +338,7 @@ h3 {
 
 .marketing-photo a {
   display: grid;
-  min-height: 12rem;
-  aspect-ratio: 3 / 4;
+  height: clamp(12rem, 26vw, 18rem);
   place-items: center;
   background: var(--paper);
 }
