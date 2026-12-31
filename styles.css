@@ -376,14 +376,10 @@ h3 {
   background: var(--surface);
 }
 
-.person-profile-link {
-  color: inherit;
-  text-decoration: none;
-}
-
-.person-profile-link:hover {
-  border-color: var(--red);
-  box-shadow: 0 5px 16px rgb(74 21 18 / 12%);
+.person-photo-link {
+  display: block;
+  flex: 0 0 auto;
+  border-radius: .75rem;
 }
 
 .profile-link-cue {
@@ -392,6 +388,7 @@ h3 {
   color: var(--red-dark);
   font-size: .78rem;
   font-weight: 800;
+  text-decoration: underline;
 }
 
 .person-card > img,
