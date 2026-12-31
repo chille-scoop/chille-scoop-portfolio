@@ -430,6 +430,7 @@ h3 {
   text-decoration: underline;
 }
 
+.person-photo-link img,
 .person-card > img,
 .person-list img {
   width: 4rem;
