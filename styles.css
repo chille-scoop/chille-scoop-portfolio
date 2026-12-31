@@ -364,7 +364,15 @@ h3 {
   padding: 1.5rem;
   border-top: 1px solid var(--line);
   background: var(--surface);
-  text-align: center;
+}
+
+.footer-inner {
+  display: flex;
+  max-width: 70rem;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  margin: 0 auto;
 }
 
 .footer p {
@@ -372,24 +380,32 @@ h3 {
 }
 
 .footer-contact {
-  margin-top: .8rem !important;
   font-weight: 800;
+  text-align: right;
 }
 
 .footer-social {
   display: flex;
-  justify-content: center;
-  gap: .6rem;
-  margin-top: .45rem;
+  justify-content: flex-end;
+  gap: .75rem;
+  margin-top: .55rem;
 }
 
 .footer-social a {
-  border: 1px solid var(--line);
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
   border-radius: 999px;
-  padding: .3rem .85rem;
+  border: 1px solid var(--line);
+  padding: .45rem .9rem;
   background: var(--paper);
   font-weight: 800;
   text-decoration: none;
+}
+
+.footer-social svg {
+  width: 1.1rem;
+  height: 1.1rem;
 }
 
 .footer-social a:hover {
@@ -584,6 +600,18 @@ h3 {
   .content {
     padding-right: 1rem;
     padding-left: 1rem;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .footer-contact,
+  .footer-social {
+    justify-content: flex-start;
+    text-align: left;
   }
 
   .team-level,
